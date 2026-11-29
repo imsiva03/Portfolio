@@ -88,8 +88,9 @@ svg {
 
   background: var(--paper);
   border: 1px solid #d2cdb9;
-  border-radius: 22px;
+  border-radius: 20px;
 }
+
 
 /* ==========================================
    HERO + ABOUT + PROJECTS WRAPPER
@@ -105,7 +106,7 @@ svg {
   padding: 0;
 
   background: var(--olive);
-  border-radius: 42px;
+  border-radius: px;
 
   overflow: clip;
   isolation: isolate;
