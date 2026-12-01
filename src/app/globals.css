@@ -173,7 +173,7 @@ svg {
 body {
   --portfolio-width: min(97%, 1600px);
   --portfolio-header-gap: 36px;
-  --portfolio-surface: rgb(191 196 144 / 68%);
+  --portfolio-hero-background: linear-gradient(135deg, #b3b97a, #9fa666);
   background: #eee9d7;
 }
 body .portfolio-shell {
@@ -183,6 +183,15 @@ body .portfolio-shell {
   margin: calc(var(--navbar-height) + var(--portfolio-header-gap)) auto 24px;
   width: var(--portfolio-width);
 }
+body:has(.portfolio-shell)::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: -1;
+  height: calc(var(--navbar-height) + var(--portfolio-header-gap));
+  background: white;
+  pointer-events: none;
+}
 .portfolio-shell .home-about-wrapper {
   background: transparent;
   border-radius: 0;
@@ -190,12 +199,11 @@ body .portfolio-shell {
 body .portfolio-navbar {
   width: var(--portfolio-width);
   border-radius: 40px;
-  background: var(--portfolio-surface);
-  backdrop-filter: blur(16px);
+  background: var(--portfolio-hero-background);
   box-shadow: none;
 }
 .home-about-wrapper > .hero-section {
-  background: linear-gradient(135deg, #b3b97a, #9fa666);
+  background: var(--portfolio-hero-background);
   border-radius: clamp(24px, 3vw, 48px);
   min-height: calc(100svh - var(--navbar-height) - 32px);
   padding-block: clamp(76px, 10vh, 145px);
@@ -262,7 +270,7 @@ body .portfolio-navbar {
   transform: translateX(-50%);
   width: clamp(150px, 39%, 630px);
   height: clamp(15px, 2.3vw, 34px);
-  color: var(--paper);
+  color: white;
   pointer-events: none;
 }
 .hero-title em {
