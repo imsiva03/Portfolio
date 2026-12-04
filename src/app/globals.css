@@ -173,6 +173,7 @@ svg {
 body {
   --portfolio-width: min(97%, 1600px);
   --portfolio-header-gap: 36px;
+  --portfolio-header-backdrop: #d5d4b1;
   --portfolio-hero-background: linear-gradient(135deg, #b3b97a, #9fa666);
   background: #eee9d7;
 }
@@ -189,7 +190,7 @@ body:has(.portfolio-shell)::after {
   inset: 0 0 auto;
   z-index: -1;
   height: calc(var(--navbar-height) + var(--portfolio-header-gap));
-  background: white;
+  background: var(--portfolio-header-backdrop);
   pointer-events: none;
 }
 .portfolio-shell .home-about-wrapper {
@@ -270,7 +271,7 @@ body .portfolio-navbar {
   transform: translateX(-50%);
   width: clamp(150px, 39%, 630px);
   height: clamp(15px, 2.3vw, 34px);
-  color: white;
+  color: var(--portfolio-header-backdrop);
   pointer-events: none;
 }
 .hero-title em {

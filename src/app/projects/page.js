@@ -11,7 +11,7 @@ export default function ProjectsPage() {
         <Projects heading="Selected projects" showAllLink={false} />
       </main>
       <footer className="site-footer">
-        <Contact />
+        <Contact />\
         <div className="mx-auto max-w-7xl px-5">
           <Footer />
         </div>
