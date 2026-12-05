@@ -8,7 +8,6 @@ export default function ProjectsPage() {
     <>
       <Navbar />
       <main className="mx-auto max-w-7xl px-5 pt-20">
-        
         <Projects heading="Selected projects" showAllLink={false} />
       </main>
       <footer className="site-footer">
