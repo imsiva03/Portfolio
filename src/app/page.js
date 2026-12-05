@@ -12,7 +12,6 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      
       <MarqueeVisibility />
 
       <main className="portfolio-shell">
