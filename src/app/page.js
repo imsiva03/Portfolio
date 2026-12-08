@@ -25,6 +25,7 @@ export default function Home() {
 
         <WebsiteShowcase />
       </main>
+      
       <Footer />
     </>
   );
